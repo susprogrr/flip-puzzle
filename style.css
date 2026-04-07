@@ -1,0 +1,157 @@
+/* =========================
+   テーマ変数
+========================= */
+:root {
+  --bg: #f5f7fa;
+  --card-bg: #ffffff;
+  --text: #333;
+  --cell-off: #444;
+  --cell-on: #ffd700;
+  --button: #4caf50;
+  --button-hover: #43a047;
+}
+
+body.dark {
+  --bg: #1e1e1e;
+  --card-bg: #2c2c2c;
+  --text: #f0f0f0;
+  --cell-off: #555;
+  --cell-on: #ffeb3b;
+  --button: #607d8b;
+  --button-hover: #546e7a;
+}
+
+/* =========================
+   基本レイアウト
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica", "Arial", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+/* =========================
+   カード
+========================= */
+.card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* =========================
+   レベル選択
+========================= */
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.level-grid button {
+  padding: 12px 0;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  background: var(--button);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.level-grid button:hover {
+  background: var(--button-hover);
+}
+
+/* =========================
+   テーマ切替ボタン
+========================= */
+.theme-btn {
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background: var(--button);
+  color: white;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background: var(--button-hover);
+}
+
+/* =========================
+   ゲーム画面
+========================= */
+.moves {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#board {
+  display: grid;
+  gap: 5px;
+  justify-content: center;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background: var(--cell-off);
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.cell.on {
+  background: var(--cell-on);
+}
+
+/* =========================
+   スマホ最適化
+========================= */
+@media (max-width: 480px) {
+  .cell {
+    width: 45px;
+    height: 45px;
+  }
+  .level-grid button {
+    font-size: 16px;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .cell {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+
+
+

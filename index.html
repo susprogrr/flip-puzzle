@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>反転パズル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1 class="title">反転パズル</h1>
+
+  <button id="theme-toggle" class="theme-btn">テーマ切替</button>
+
+  <!-- レベル選択画面 -->
+  <div id="level-select" class="card">
+    <h2>レベルを選んでね</h2>
+    <div id="level-buttons" class="level-grid"></div>
+  </div>
+
+  <!-- ゲーム画面 -->
+  <div id="game" class="card" style="display:none;">
+    <div id="moves" class="moves">手数: 0</div>
+    <div id="board"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
